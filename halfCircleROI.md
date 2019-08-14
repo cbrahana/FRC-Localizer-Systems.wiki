@@ -8,7 +8,7 @@ Principle of Operation:
   CV2's ellipse allows for a semicircle to be drawn, so this converts certain info into the inputs for that.
 ***
 Inputs:
-  IMAGE (link WIP): pixel radius of lens image, total image size, centerpoint of image
+  [IMAGE](https://github.com/cbrahana/FRC-Localizer-Systems/wiki/IMAGE): pixel radius of lens image, total image size, centerpoint of image
   direction: The angle that odometry thinks the POI makes _relative to the robot_. 
 Outputs: 
   img: an unapplied mask
