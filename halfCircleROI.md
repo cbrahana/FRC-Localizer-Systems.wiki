@@ -1,6 +1,7 @@
 halfCircleROI:
 function
-***
+  
+
 Description:
   Given a bit of information about the camera and image parameters, and a perticular direction of interest, this function will create a mask covering the area of the image plus or minus 90 degrees, so that only half the image has any operations performed to it. It is an attempt to reduce runtime cost.
 ***
